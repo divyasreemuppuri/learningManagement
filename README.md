@@ -1,4 +1,4 @@
-# LearnHub — Full-Stack MERN Learning Management System
+<img width="1917" height="910" alt="Screenshot 2026-12-11 105824" src="https://github.com/user-attachments/assets/78369bb5-9bac-4f3f-af9e-9598f8885318" /><img width="1917" height="910" alt="Screenshot 2026-12-11 105824" src="https://github.com/user-attachments/assets/714ccc4f-e020-41aa-82a2-da987ac155fe" /># LearnHub — Full-Stack MERN Learning Management System
 
 ## 1. Project Name & Description
 **LearnHub** is a full-stack Learning Management System (LMS) built from scratch with the **MERN stack** (**M**ongoDB, **E**xpress.js, **R**eact.js, **N**ode.js). It provides role-based workflows and dedicated dashboards for **Administrators**, **Instructors**, and **Students**—supporting course authoring, curriculum management, student enrollment, lesson progress tracking, backend-graded quizzes, file uploads, and platform analytics.
@@ -181,18 +181,10 @@ See [docs/API_DOCUMENTATION.md](docs/API_DOCUMENTATION.md), [docs/DATABASE_SCHEM
 
 ---
 
-## 7. Screenshots / Short Demonstration
-
-> Add screenshots from your running local or deployed app under `docs/screenshots/` and link them below before final submission.
-
-- **Public Landing Page & Course Discovery**: `![Landing Page](docs/screenshots/landing-page.png)` *(Pending capture)*
-- **Student Learning Player & Quiz Results**: `![Student Learning](docs/screenshots/student-learning.png)` *(Pending capture)*
-- **Instructor Curriculum & Quiz Builder**: `![Instructor Course Builder](docs/screenshots/instructor-courses.png)` *(Pending capture)*
-- **Admin Dashboard Analytics & Approvals**: `![Admin Dashboard](docs/screenshots/admin-dashboard.png)` *(Pending capture)*
 
 ---
 
-## 8. AI Development Experience — Code0 (VS Code Extension)
+## 7. AI Development Experience — Code0 (VS Code Extension)
 
 > **Action Required Before Final Submission**: Complete **3–5 real development sessions** using the **Code0 VS Code extension** inside Visual Studio Code, then replace the `[TO BE FILLED AFTER YOUR CODE0 SESSION]` placeholders below (and in [docs/CODE0_USAGE.md](docs/CODE0_USAGE.md)) with your actual prompts, Code0 assistance, and verified outcomes. Do not leave fabricated claims.
 
